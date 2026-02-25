@@ -1,0 +1,264 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qi Rong — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- anime.js v3 library (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <!-- Custom portfolio animations -->
+  <script src="anime.js" defer></script>
+</head>
+  <body>
+    <!-- ── Marquee ── -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-inner">
+        <span>Qi Rong</span><span class="dot">✦</span> <span>Designer</span
+        ><span class="dot">✦</span> <span>Developer</span
+        ><span class="dot">✦</span> <span>Creator</span
+        ><span class="dot">✦</span> <span>NTUT</span><span class="dot">✦</span>
+        <span>Qi Rong</span><span class="dot">✦</span> <span>Designer</span
+        ><span class="dot">✦</span> <span>Developer</span
+        ><span class="dot">✦</span> <span>Creator</span
+        ><span class="dot">✦</span> <span>NTUT</span><span class="dot">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span>Qi Rong</span><span class="dot">✦</span> <span>Designer</span
+        ><span class="dot">✦</span> <span>Developer</span
+        ><span class="dot">✦</span> <span>Creator</span
+        ><span class="dot">✦</span> <span>NTUT</span><span class="dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ── Nav ── -->
+    <nav>
+      <div class="nav-logo">QR</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="hero" id="about">
+      <!-- floating badge -->
+      <div class="badge-float">✦ Available for work</div>
+
+      <div class="hero-main">
+        <!-- Left: Name -->
+        <div>
+          <h1 class="hero-name">
+            <span class="first">Qi</span>
+            <span class="last">Rong</span>
+          </h1>
+        </div>
+
+        <!-- Right: Clock + tags + desc -->
+        <div class="hero-right">
+          <!-- Live Clock Card -->
+          <div class="clock-card">
+            <div class="clock-label">Local Time</div>
+            <div id="clock-time">00:00:00</div>
+            <div id="clock-date">—</div>
+          </div>
+
+          <!-- Tags -->
+          <div class="hero-tag-row">
+            <span class="tag tag-fill">Designer</span>
+            <span class="tag tag-fill-sky">Developer</span>
+            <span class="tag tag-outline">NTUT</span>
+            <span class="tag tag-outline">Creative</span>
+          </div>
+
+          <!-- Desc -->
+          <p class="hero-desc">
+            Crafting bold, layered experiences at the intersection of design &
+            code. I turn ideas into vibrant, purposeful interfaces.
+          </p>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-footer">
+        <div class="scroll-hint">
+          <span class="scroll-line"></span>
+          <span>Scroll to explore</span>
+        </div>
+        <div class="location-badge">📍 Taipei, Taiwan</div>
+      </div>
+    </section>
+
+    <!-- ── Bento Grid ── -->
+    <section class="section" id="work">
+      <div class="section-label">Selected Skills &amp; Info</div>
+
+      <div class="bento">
+        <!-- Quote / Bio Card -->
+        <div class="card card-dark c8 r2">
+          <div
+            class="deco-circle"
+            style="
+              width: 300px;
+              height: 300px;
+              background: var(--lime);
+              bottom: -80px;
+              right: -80px;
+            "
+          ></div>
+          <p class="quote-text">
+            "I design bold,<br />
+            <em>layered identities</em><br />
+            with personality."
+          </p>
+        </div>
+
+        <!-- Projects Count -->
+        <div class="card card-lime c4">
+          <div class="card-num">12+</div>
+          <div class="card-sub">Projects Completed</div>
+        </div>
+
+        <!-- Experience -->
+        <div class="card card-coral c4">
+          <div class="card-num">3+</div>
+          <div class="card-sub">Years of Study</div>
+        </div>
+
+        <!-- Skills -->
+        <div class="card card-dark card-outline c6 r2">
+          <div class="card-title" style="color: var(--cream)">Skills</div>
+          <div class="pill-cloud">
+            <span class="pill">Figma</span>
+            <span class="pill">HTML/CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">React</span>
+            <span class="pill">Python</span>
+            <span class="pill">UI/UX</span>
+            <span class="pill">Branding</span>
+            <span class="pill">Motion</span>
+            <span class="pill">Git</span>
+          </div>
+        </div>
+
+        <!-- Interest Card -->
+        <div class="card card-yellow c6">
+          <div class="card-title">Interests</div>
+          <div class="card-body">
+            Typography · Color Theory · Generative Art · Human-Computer
+            Interaction
+          </div>
+        </div>
+
+        <!-- Availability -->
+        <div
+          class="card card-pink c4"
+          style="display: flex; flex-direction: column; justify-content: center"
+        >
+          <div style="font-size: 36px; margin-bottom: 8px">✦</div>
+          <div class="card-title" style="font-size: 20px">
+            Open to<br />Collaboration
+          </div>
+        </div>
+
+        <!-- Live ticker -->
+        <div
+          class="card card-sky c8"
+          style="display: flex; align-items: center; gap: 24px"
+        >
+          <div>
+            <div
+              class="card-label"
+              style="
+                font-family: &quot;Space Mono&quot;, monospace;
+                font-size: 11px;
+                letter-spacing: 0.18em;
+                text-transform: uppercase;
+                opacity: 0.6;
+                margin-bottom: 6px;
+              "
+            >
+              Right Now
+            </div>
+            <div
+              id="bento-clock"
+              style="
+                font-family: &quot;Space Mono&quot;, monospace;
+                font-size: clamp(20px, 3vw, 34px);
+                font-weight: 700;
+                letter-spacing: -0.02em;
+                color: var(--dark);
+              "
+            ></div>
+            <div
+              style="font-size: 13px; opacity: 0.65; margin-top: 4px"
+              id="bento-date"
+            ></div>
+          </div>
+          <div
+            style="flex: 1; text-align: right; font-size: 40px; opacity: 0.3"
+          >
+            🕐
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Experience / Timeline ── -->
+    <section class="section" style="padding-top: 0" id="experience">
+      <div class="section-label">Experience &amp; Education</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">2022 —</div>
+          <div class="tl-content">
+            <h3>National Taipei University of Technology (NTUT)</h3>
+            <p>
+              Currently pursuing a degree focused on design and technology.
+              Exploring the boundaries of creative computing.
+            </p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2023</div>
+          <div class="tl-content">
+            <h3>UI/UX Freelance Projects</h3>
+            <p>
+              Delivered end-to-end design solutions for startups — branding, app
+              interfaces, and digital identities.
+            </p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2024</div>
+          <div class="tl-content">
+            <h3>Front-End Development</h3>
+            <p>
+              Sharpened development skills building responsive, animated web
+              experiences from Figma prototypes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact CTA ── -->
+    <section class="cta-section" id="contact">
+      <div class="cta-bg"></div>
+      <div class="cta-label">Let's create together</div>
+      <h2 class="cta-heading">Make a<br /><span>mess</span><br />with me.</h2>
+      <a href="mailto:qirong@example.com" class="cta-btn"> Say Hello ✦ </a>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer>
+      <div class="f-name">Qi Rong</div>
+      <div class="f-copy">© <span id="year"></span> — All rights reserved</div>
+    </footer>
+  </body>
+</html>
